@@ -25,7 +25,7 @@ export default function Home() {
     <a className="skip-link" href="#main">本文へ移動</a>
     <header className="site-header">
       <a className="brand" href="#top" aria-label="TUBUSA/備 トップ"><span className="brand-mark" aria-hidden="true"><i/><i/><i/></span><span>TUBUSA/備</span></a>
-      <nav aria-label="メインナビゲーション"><a href="#concept">構想</a><a href="#world">仕組み</a><a href="#usecase">利用イメージ</a><a className="nav-cta" href="#contact" onClick={() => track("download_concept_click")}>構想資料</a></nav>
+      <nav aria-label="メインナビゲーション"><a href="#concept">構想</a><a href="#world">仕組み</a><a href="#usecase">利用イメージ</a><a className="language-link" href="/en" lang="en">EN</a><a className="nav-cta" href="#contact" onClick={() => track("download_concept_click")}>構想資料</a></nav>
     </header>
     <main id="main">
       <section className="hero" id="top" aria-labelledby="hero-title">

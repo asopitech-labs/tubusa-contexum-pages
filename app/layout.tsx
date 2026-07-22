@@ -13,7 +13,8 @@ export async function generateMetadata(): Promise<Metadata> {
     title: "TUBUSA/備 — 同じ今から、次を決める。",
     description: "事業全体を細部まで捉え、人材、案件、作業、売上、資金をひとつながりの仕事として共有し、判断し、動かすための備え。",
     keywords: ["業務システム", "Excel管理", "業務アプリ", "全体最適", "現場最適", "事業管理", "経営管理", "業務プロセス"],
-    openGraph: { type: "website", locale: "ja_JP", url: origin, siteName: "TUBUSA/備", title: "TUBUSA/備 — 同じ今から、次を決める。", description: "事業全体を細部まで捉え、ひとつながりの仕事として共有し、判断し、動かすための備え。", images: [{ url: socialImage, width: 1672, height: 941, alt: "TUBUSA/備 — 同じ今から、次を決める。" }] },
+    alternates: { canonical: origin, languages: { "ja-JP": origin, "en-US": new URL("/en", origin).toString() } },
+    openGraph: { type: "website", locale: "ja_JP", alternateLocale: ["en_US"], url: origin, siteName: "TUBUSA/備", title: "TUBUSA/備 — 同じ今から、次を決める。", description: "事業全体を細部まで捉え、ひとつながりの仕事として共有し、判断し、動かすための備え。", images: [{ url: socialImage, width: 1672, height: 941, alt: "TUBUSA/備 — 同じ今から、次を決める。" }] },
     twitter: { card: "summary_large_image", title: "TUBUSA/備 — 同じ今から、次を決める。", description: "One business. Not one system.", images: [socialImage] },
   };
 }
