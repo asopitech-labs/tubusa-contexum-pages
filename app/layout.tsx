@@ -10,11 +10,11 @@ export async function generateMetadata(): Promise<Metadata> {
   const socialImage = new URL("/og.png", origin).toString();
   return {
     metadataBase: new URL(origin),
-    title: "Contexum — 同じ今から、次を決める。",
-    description: "人材、案件、作業、売上、資金を別々の表やアプリではなく、ひとつながりの仕事として見る。状況を知るだけでなく、その場で判断し、動かせる共有事業実行環境の構想。",
+    title: "TUBUSA/備 — 同じ今から、次を決める。",
+    description: "事業全体を細部まで捉え、人材、案件、作業、売上、資金をひとつながりの仕事として共有し、判断し、動かすための備え。",
     keywords: ["業務システム", "Excel管理", "業務アプリ", "全体最適", "現場最適", "事業管理", "経営管理", "業務プロセス"],
-    openGraph: { type: "website", locale: "ja_JP", url: origin, siteName: "Contexum", title: "同じ今から、次を決める。", description: "人材、案件、作業、売上、資金。ひとつながりの仕事として見て、判断し、動かす。", images: [{ url: socialImage, width: 1730, height: 973, alt: "同じ今から、次を決める。" }] },
-    twitter: { card: "summary_large_image", title: "同じ今から、次を決める。", description: "One business. Not one system.", images: [socialImage] },
+    openGraph: { type: "website", locale: "ja_JP", url: origin, siteName: "TUBUSA/備", title: "TUBUSA/備 — 同じ今から、次を決める。", description: "事業全体を細部まで捉え、ひとつながりの仕事として共有し、判断し、動かすための備え。", images: [{ url: socialImage, width: 1672, height: 941, alt: "TUBUSA/備 — 同じ今から、次を決める。" }] },
+    twitter: { card: "summary_large_image", title: "TUBUSA/備 — 同じ今から、次を決める。", description: "One business. Not one system.", images: [socialImage] },
   };
 }
 
